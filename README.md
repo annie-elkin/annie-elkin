@@ -27,6 +27,7 @@ My background spans retail, e-commerce, and enterprise technology. I enjoy under
 📍 Austin, TX
 
 💼 LinkedIn: [https://www.linkedin.com/in/annie-elkin/]
+
 🌐 Portfolio: Coming soon
 
 <!--
